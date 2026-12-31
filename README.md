@@ -50,5 +50,5 @@ Android 5.0（API 21）及以上，通用 CPU 架构。
 
 ## 链接
 
-- 官网：https://pan.2li.xyz/xiangji.html
+- 官网：https://pan.2li.xyz/app.html
 - 下载：https://pan.quark.cn/s/5b3cae378a9b
